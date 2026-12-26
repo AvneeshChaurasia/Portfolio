@@ -42,7 +42,7 @@ const projects = [
     ],
     image: "/projects/agentic-ai-safety.png",
     github: "https://github.com/AvneeshChaurasia/Agentic-AI-for-Safety-Monitoring-with-Construction-Risk-Analytics",
-    demo: "https://agentic-ai-for-safety-monitoring-wi.vercel.app/",
+    // demo: "https://agentic-ai-for-safety-monitoring-wi.vercel.app/",
     icon: ShieldCheck,
     theme: "accident",
   },
